@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: 'Poppins', sans-serif; text-align: center; background-color: #f9f9f9; }
+
+header { background: linear-gradient(135deg, #6e8efb, #a777e3); color: white; padding: 80px 20px; }
+
+.profile-img { width: 200px; border-radius: 50%; margin: 20px 0; }
+
+/* Spacing fix for skills heading */
+.skills-heading { margin-top: 50px; margin-bottom: 20px; }
+
+.skill-item {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    text-align: left;
+    overflow: hidden; /* Clears the float */
+}
+
+/* Reduced size for icons */
+.skill-img {
+    float: left;
+    width: 150px; 
+    margin-right: 50px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #ff7e5f;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-top: 30px;
+}
